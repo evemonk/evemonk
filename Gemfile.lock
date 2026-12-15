@@ -181,7 +181,7 @@ GEM
     diff-lcs (1.6.2)
     down (5.4.2)
       addressable (~> 2.8)
-    drb (2.2.3)
+    drb (2.3.0)
     ed25519 (1.4.0)
     email_address (0.2.10)
       base64
@@ -1081,7 +1081,7 @@ CHECKSUMS
   devise_zxcvbn (6.0.0) sha256=92b45f0b50657f17d9472dfb72b4414482f59942a0cbdd8c4346e054d77ee3ee
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
   down (5.4.2) sha256=516e5e01e7a96214a7e2cd155aac6f700593038ae6c857c0f4a05413b1c58acf
-  drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
+  drb (2.3.0) sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118
   ed25519 (1.4.0) sha256=16e97f5198689a154247169f3453ef4cfd3f7a47481fde0ae33206cdfdcac506
   email_address (0.2.10) sha256=7a1eaba9cd5396f186d661cd1a25ea824a6ceeeadc1e6a11674fb4171afff138
   erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
